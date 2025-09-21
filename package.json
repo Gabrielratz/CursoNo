@@ -1,0 +1,40 @@
+{
+  "name": "cursonode2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "@sentry/node": "^10.12.0",
+    "bcryptjs": "^3.0.2",
+    "bee-queue": "^1.7.1",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "express-async-errors": "^3.1.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.6",
+    "pg": "^8.16.3",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.7",
+    "splendid-ui": "^0.11.0-alpha.4",
+    "youch": "^3.3.4",
+    "yup": "^1.7.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.34.0",
+    "eslint": "^9.34.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.4",
+    "globals": "^16.3.0",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.6.2",
+    "sequelize-cli": "^6.6.3",
+    "sucrase": "^3.35.0"
+  },
+  "scripts": {
+    "dev": "nodemon ./src/server.js",
+    "playground": "nodemon ./src/playground.js",
+    "queue": "nodemon ./src/queue.js"
+  }
+}
